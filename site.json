@@ -1,7 +1,7 @@
 {
-  "developerName": "Your Name",
-  "email": "your-email@gmail.com",
+  "developerName": "Orbitbrick Studio",
+  "email": "support.orbitbrick@gmail.com",
   "apps": [
-    { "name": "Color Sort Mania", "playUrl": "" }
+    { "name": "Tintova: Color & Water Sort", "playUrl": "" }
   ]
 }
